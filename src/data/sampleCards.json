@@ -1,0 +1,99 @@
+[
+  {
+    "id": "1",
+    "japanese": "こんにちは",
+    "chinese": "你好",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "2",
+    "japanese": "ありがとう",
+    "chinese": "谢谢",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "3",
+    "japanese": "さようなら",
+    "chinese": "再见",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "4",
+    "japanese": "おはよう",
+    "chinese": "早上好",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "5",
+    "japanese": "こんばんは",
+    "chinese": "晚上好",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "6",
+    "japanese": "すみません",
+    "chinese": "对不起",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "7",
+    "japanese": "水",
+    "chinese": "水",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "8",
+    "japanese": "本",
+    "chinese": "书",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "9",
+    "japanese": "食べる",
+    "chinese": "吃",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "10",
+    "japanese": "見る",
+    "chinese": "看",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "11",
+    "japanese": "行く",
+    "chinese": "去",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  },
+  {
+    "id": "12",
+    "japanese": "来る",
+    "chinese": "来",
+    "attempts": 0,
+    "correct": 0,
+    "incorrect": 0
+  }
+]
+

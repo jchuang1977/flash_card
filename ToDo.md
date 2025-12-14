@@ -82,7 +82,7 @@ Each task includes **clear acceptance criteria** so you know exactly when it is 
 
 ## Phase 2 — Learning State Tracking (Medium)
 
-### ⬜ Track Attempts Per Card
+### ✅ Track Attempts Per Card
 **Tasks**
 - Increment attempt count on answer
 - Track correct vs incorrect counts
@@ -93,7 +93,7 @@ Each task includes **clear acceptance criteria** so you know exactly when it is 
 
 ---
 
-### ⬜ Persist Progress to Local Storage
+### ✅ Persist Progress to Local Storage
 **Tasks**
 - Save flashcard state to `localStorage`
 - Load saved state on app startup
